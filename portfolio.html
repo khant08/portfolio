@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IT Student Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Font Awesome Icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+  />
+</head>
+<body>
+  <!-- Ambient background glow elements -->
+  <div class="glow-sphere sphere-1"></div>
+  <div class="glow-sphere sphere-2"></div>
+  <div class="glow-sphere sphere-3"></div>
+
+  <!-- Glass Navigation -->
+  <header class="glass-nav">
+    <div class="logo">&lt;DevPortfolio /&gt;</div>
+    <nav>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#skills" class="nav-link">Skills</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- Hero / Profile Section -->
+    <section id="hero" class="glass-card hero-card">
+      <div class="profile-container">
+        <div class="profile-frame">
+          <img
+            src="img/Image (5).jpg"
+            alt="Profile Image"
+            id="profile-img"
+          />
+        </div>
+      </div>
+      <div class="hero-text">
+        <span class="badge">IT Student & Developer</span>
+        <h1>Hello, I'm <span class="highlight">Your Name</span></h1>
+        <p class="bio">
+          Passionate Information Technology student with a strong foundation in core software engineering, object-oriented programming with Java, and modern web interfaces using HTML & CSS.
+        </p>
+
+        <!-- Social / Contact Links -->
+        <div class="social-links">
+          <a href="https://github.com/yourusername" target="_blank" class="social-btn" aria-label="GitHub">
+            <i class="fab fa-github"></i>
+            <span>GitHub</span>
+          </a>
+          <a href="mailto:your.email@gmail.com" class="social-btn" aria-label="Gmail">
+            <i class="fas fa-envelope"></i>
+            <span>Gmail</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="glass-card">
+      <h2><i class="fas fa-user-graduate"></i> Academic Background</h2>
+      <p>
+        Currently pursuing a Degree in Information Technology. Focused on building strong fundamentals in software architecture, algorithm design, data structures, and responsive front-end engineering.
+      </p>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="glass-card">
+      <h2><i class="fas fa-code"></i> Core Competencies</h2>
+      <div class="skills-grid">
+        <div class="skill-item">
+          <div class="skill-header">
+            <i class="fab fa-java skill-icon java"></i>
+            <h3>Java</h3>
+          </div>
+          <p>OOP Principles, Data Structures, Algorithms, Console Apps, Desktop Logic</p>
+        </div>
+
+        <div class="skill-item">
+          <div class="skill-header">
+            <i class="fab fa-html5 skill-icon html"></i>
+            <h3>HTML5</h3>
+          </div>
+          <p>Semantic Layouts, Accessibility Best Practices, Structural Web Architecture</p>
+        </div>
+
+        <div class="skill-item">
+          <div class="skill-header">
+            <i class="fab fa-css3-alt skill-icon css"></i>
+            <h3>CSS3</h3>
+          </div>
+          <p>Flexbox, CSS Grid, Glassmorphism Styling, Keyframe Animations, Responsive Design</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="glass-card">
+      <h2><i class="fas fa-laptop-code"></i> Featured Work</h2>
+      <div class="projects-grid">
+        <article class="project-card">
+          <h3>Java Student Management System</h3>
+          <p>
+            An OOP-based Java application implementing CRUD operations, data validation, and structured file persistence.
+          </p>
+          <div class="tags">
+            <span class="tag">Java</span>
+            <span class="tag">OOP</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <h3>Glassmorphism UI Concept</h3>
+          <p>
+            A responsive front-end web dashboard featuring CSS backdrop filters, custom CSS variables, and modern layouts.
+          </p>
+          <div class="tags">
+            <span class="tag">HTML5</span>
+            <span class="tag">CSS3</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="glass-card contact-card">
+      <h2><i class="fas fa-paper-plane"></i> Get In Touch</h2>
+      <p>Interested in collaborating on a project or discussing IT opportunities?</p>
+      <div class="contact-actions">
+        <a href="mailto:your.email@gmail.com" class="btn-primary">
+          <i class="fas fa-envelope"></i> Send Email
+        </a>
+        <a href="https://github.com/yourusername" target="_blank" class="btn-secondary">
+          <i class="fab fa-github"></i> Visit Profile
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Your Name. Built with HTML, CSS & JS.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
